@@ -1,4 +1,4 @@
-Nama Kelompo: Jasa & Kreatif
+Nama Kelompok: Jasa & Kreatif
 
 Jenis usaha : bengkel 
 
